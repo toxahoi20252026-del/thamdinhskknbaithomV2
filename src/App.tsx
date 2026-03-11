@@ -318,6 +318,8 @@ function MainApp() {
     { username: 'daophian', password: '17091986', fullName: 'Đào Thị Phi An', role: 'judge' },
     { username: 'nguyenthilua', password: '05121987', fullName: 'Nguyễn Thị Lụa', role: 'judge' },
     { username: 'phamthianhtuyết', password: '07091985', fullName: 'Phạm Thị Ánh Tuyết', role: 'judge' },
+    { username: 'nguyentritai', password: '21051980', fullName: 'Nguyễn Trí Tài', role: 'judge' },
+    { username: 'nguyenthingocgiau', password: '05051996', fullName: 'Nguyễn Thị Ngọc Giàu', role: 'judge' },
   ];
 
   const handleLogin = async (e: React.FormEvent) => {
